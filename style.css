@@ -1,0 +1,483 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Aeonik", system-ui, sans-serif !important;
+}
+
+nav {
+  padding: 0.5rem 1rem;
+}
+
+.navbar-nav .nav-link {
+  position: relative;
+  font-weight: 500;
+  color: #111;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #00d680;
+  cursor: pointer;
+}
+
+.buttonn {
+  background-color: #00d680d5;
+  transition: all ease 0.7s;
+  color: white;
+  border: 1px solid transparent;
+}
+
+.btn.border {
+  border-color: #ccc !important;
+}
+
+.navbar {
+  z-index: 1030; /* over content */
+}
+
+.sec1-img {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5)),
+    url(/pinwheels-6535595.jpg);
+  min-height: 100vh;
+  width: 100%;
+  padding: 0px 13px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.laal:hover {
+  transition: all 1s ease;
+}
+.laal:hover svg {
+  transition: all 0.5s ease;
+  transform: rotate(360deg);
+}
+
+.card-small {
+  position: relative;
+  width: 100%;
+  max-width: 280px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  padding-bottom: 50px; /* space for button */
+  font-size: 14px;
+}
+
+.card-small .thumb {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  position: relative;
+}
+.card-small .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-small .text {
+  padding: 8px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.card-small .text .small {
+  margin: 0;
+  font-size: 0.75rem;
+  opacity: 0.85;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.card-small .text .title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.circle-btn {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.circle-btn:hover {
+  transform: scale(1.05);
+}
+.circle-btn svg {
+  width: 16px;
+  height: 16px;
+  stroke: #fff;
+  stroke-width: 2;
+  fill: none;
+}
+
+/* Responsive tweaks */
+.display-1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+}
+
+@media (max-width: 991.98px) {
+  .navbar-nav {
+    text-align: center;
+  }
+  .navbar-nav .nav-link {
+    padding: 0.5rem 0;
+  }
+  .sec1-img {
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+  .sec1-inner {
+    flex-direction: column-reverse;
+  }
+}
+.baxxa {
+  bottom: 0%;
+  left: 0%;
+  position: relative; /* needed for the pseudo-element */
+  padding: 1rem 2rem;
+  background: white;
+  border: 4px solid #333;
+  border-radius: 0 1rem 0 1rem; /* normal rounding on left corners */
+  overflow: visible; /* allow outward bulge to show */
+  font-family: system-ui, sans-serif;
+}
+
+/* outward bulge on the right edge */
+.baxxa::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -24px; /* half of bulge size to stick out */
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  background: white;
+  border: 4px solid #333;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+.login {
+  transition: all ease 0.7s;
+}
+.login:hover {
+  background-color: #00d680;
+  color: white;
+}
+.dabbey {
+  width: 250px;
+  height: 250px;
+  border: 1px solid rgba(128, 128, 128, 0.5);
+}
+
+.dabbey:nth-child(n) {
+  filter: grayscale(1);
+}
+
+.dabbey:first-child {
+  filter: grayscale(0);
+}
+
+.boxofcards :nth-child(1) {
+  border-radius: 1rem 0rem 0rem 0rem;
+}
+.boxofcards2 :nth-child(1) {
+  border-radius: 0rem 0rem 0rem 1rem;
+}
+.boxofcards :nth-child(3) {
+  border-radius: 0rem 1rem 0rem 0rem;
+}
+.boxofcards2 :nth-child(3) {
+  border-radius: 0rem 0rem 1rem 0rem;
+}
+
+.boxofcards div,
+.boxofcards2 div {
+  border: 1px solid rgba(128, 128, 128, 0.1);
+}
+@media screen and (max-width: 986px) {
+  /* Your responsive styles here */
+
+  .boxofcards div,
+  .boxofcards2 div {
+    border-radius: 1rem !important;
+  }
+  .footer-class {
+    width: 100% !important;
+  }
+  .footer-first {
+    padding-top: 10px !important;
+  }
+
+  .footer-margin {
+    margin-top: 50px !important;
+  }
+}
+#jaga {
+  box-shadow: 0px 0px 1px 0px;
+  border-radius: 5px;
+  padding: 1px;
+}
+
+.la {
+  background-image: url("https://media.istockphoto.com/id/1405880267/photo/two-engineers-installing-solar-panels-on-roof.jpg?s=612x612&w=0&k=20&c=OvQDbJaTnMM4jPfIA3y5vrO88i98NZJRahZtnYFZCq0=");
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 15px;
+  height: 100vh;
+}
+.boxxx {
+  box-shadow: 0px 0px 1px 0px;
+  width: 250px;
+  border-radius: 10px;
+}
+#sa {
+  border-left: none;
+  border-right: none;
+  border-top: none;
+  background-color: white;
+}
+.saf a {
+  color: white;
+}
+.saf {
+  background-color: #00d680;
+  border: none;
+  color: white;
+}
+.line {
+  background-color: rgb(236, 234, 234);
+  height: 5px;
+  border-radius: 40px;
+  width: 260px;
+}
+.line {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+.asff {
+  width: 120px;
+  background-color: #00d680;
+  height: 5px;
+}
+footer {
+  margin-top: 140px;
+  background-color: black;
+  width: 100%;
+}
+.footer-line {
+  background-color: rgba(128, 128, 128, 0.403);
+  width: 100%;
+  height: 1px;
+  margin-top: 35px;
+}
+.form {
+  background-color: white;
+  width: 50vw;
+  height: 75vh;
+  z-index: 99;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.card-form {
+  background: white;
+  border-radius: var(--radius);
+  padding: 2rem 2.5rem;
+  max-width: 450px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.card-form:hover {
+  box-shadow: 0 30px 70px -10px rgba(0, 0, 0, 0.1);
+}
+.form-title {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  letter-spacing: 0.5px;
+}
+.form-group {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+.form-control {
+  background: #f9fbfd;
+  border: 1px solid #e3e8ee;
+  border-radius: 10px;
+  padding: 1.1rem 0.75rem 0.25rem;
+  width: 100%;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.form-control:focus {
+  outline: none;
+  border-color: #556cff;
+  box-shadow: 0 0 0 4px rgba(85, 108, 255, 0.18);
+  background: #fff;
+}
+label {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  font-size: 0.85rem;
+  color: #6b7a99;
+  pointer-events: none;
+  transition: transform 0.25s ease, font-size 0.25s ease, color 0.25s ease;
+  background: white;
+  padding: 0 4px;
+}
+.form-control:not(:placeholder-shown) + label,
+.form-control:focus + label {
+  transform: translateY(-38px);
+  font-size: 0.65rem;
+  color: #556cff;
+}
+.btn-primary {
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 10px;
+  font-weight: 600;
+  border: none;
+  background: linear-gradient(135deg, #556cff, #7c9aff);
+  transition: filter 0.3s ease;
+}
+.btn-primary:hover {
+  filter: brightness(1.05);
+}
+.small-text {
+  font-size: 0.75rem;
+  color: #7d8aa7;
+  margin-top: 6px;
+}
+.password-wrapper {
+  display: flex;
+  position: relative;
+}
+.toggle-pass {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #556cff;
+  padding: 0;
+}
+.invalid-feedback {
+  font-size: 0.7rem;
+}
+
+/* full-page blur layer */
+/* BLUR OVERLAY when form is active */
+/* BLUR OVERLAY */
+/* BLUR OVERLAY (always present, transitions) */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  backdrop-filter: blur(0);
+  -webkit-backdrop-filter: blur(0);
+  background: rgba(255, 255, 255, 0);
+  pointer-events: none;
+  z-index: 1;
+  transition: backdrop-filter 0.3s ease, -webkit-backdrop-filter 0.3s ease,
+    background 0.3s ease, opacity 0.3s ease;
+  opacity: 0;
+}
+
+body.blur-active::after {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.1);
+  opacity: 1;
+}
+
+/* CARD FORM */
+.card-form {
+  display: block; /* script toggles visibility */
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+
+  opacity: 1;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  will-change: opacity, transform;
+}
+
+/* hidden state: fading out */
+.card-form.hidden {
+  opacity: 0;
+  transform: translate(-50%, calc(-50% + 5px));
+  pointer-events: none;
+}
+
+/* CLOSE BUTTON */
+#cross {
+  position: absolute;
+  top: 10px;
+  right: 0;
+  margin-right: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  user-select: none;
+  z-index: 3;
+}
+.hero {
+  background-image :linear-gradient(rgba(0, 0, 0, 0.35)),url(/thomas-reaubourg-JRUVbgJJTBM-unsplash.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 88vh;
+  border-radius: 50px;
+}
+#speciality{
+  background-color: white;
+  color: #00d680;
+  border: 2px solid grey;
+  padding: 5px;
+  border-radius: 4px;
+  transition: all ease 0.30s;
+  cursor: pointer;
+}
+#speciality:hover{
+  background-color: #00d680;
+  color: white;
+}
+#demobtn{
+  background-color: black;
+  color: white;
+  padding: 15px;
+  border-radius: 4px;
+  border: none;
+}
